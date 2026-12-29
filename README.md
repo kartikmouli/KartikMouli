@@ -1,47 +1,34 @@
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/b01455f6-2275-4cde-bd44-cfbe6d7c3e2e" alt="Kartik Mouli" width="100%" />
-  <h1>Kartik Mouli</h1>
-  <h3>Backend & AI Engineer &nbsp;|&nbsp; IIT Patna, CSE '24</h3>
-</div>
+# Kartik Mouli
 
-<p align="center">
-  <a href="https://linkedin.com/in/kartik-mouli" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.kartikmouli.me" target="_blank"><img src="https://img.shields.io/badge/Portfolio-4B0082?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:kartikmouli156@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/u/monchi02/" target="_blank"><img src="https://img.shields.io/badge/LeetCode%20Knight-1878-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-  <img src="https://img.shields.io/badge/Codeforces%20Specialist-1402-1F8ACB?style=flat&logo=codeforces&logoColor=white" alt="Codeforces">
-</p>
+Software Engineer at [WorkableAI](https://www.workableai.org), building AI for large and regulated businesses: document intelligence, RAG, agents and voice bots. IIT Patna, Computer Science, 2024.
 
----
+Before this I spent two years as a founding engineer at [Unizoy](https://unizoy.com), mostly on backend systems and the AI features on top of them.
 
-### About
+[Portfolio](https://www.kartikmouli.me) · [Blog](https://www.kartikmouli.me/blog) · [LinkedIn](https://www.linkedin.com/in/kartik-mouli/) · [X](https://x.com/kartikmouli) · [Email](mailto:kartikmouli156@gmail.com)
 
-Software Development Engineer on the Core team at **Unizoy**. I build backend systems that carry real production load — distributed services, LLM/RAG pipelines, and the tooling that keeps them fast and cheap.
+## Work I've written up
 
-Most of my strongest work lives in private and company repositories, so the summary below is the honest index of it.
+Most of my work is in private repositories, so these are the best way to see how I think.
 
----
+- [Making slow brokerage reports fast](https://www.kartikmouli.me/projects/idelta-reports): I built precomputed tables, then deleted them and fixed the queries instead. Over 2 seconds down to under 300ms.
+- [Printing HTML that a model wrote](https://www.kartikmouli.me/projects/digiquick-artifacts): replacing React-PDF with Chromium, and treating model output as untrusted input.
+- [A chat widget that lives on other people's websites](https://www.kartikmouli.me/projects/converzoy-widget): plain JavaScript, no runtime dependencies, about 13 KB gzipped.
+- [Your three-attempt limit isn't a limit](https://www.kartikmouli.me/blog/otp-attempt-cap-race): an OTP race condition, closed with one Postgres update.
 
-### Stack
+## Code you can read here
 
-**Languages** &nbsp;C++ · Python · TypeScript · JavaScript · C · SQL
-**Backend** &nbsp;NestJS · Node.js · Express · FastAPI · Flask
-**Frontend** &nbsp;React · Next.js · Tailwind
-**Data** &nbsp;PostgreSQL · Redis · TypeORM · BullMQ
-**Cloud & DevOps** &nbsp;AWS (EC2, RDS, S3) · Docker · GitHub Actions · Turborepo
-**AI** &nbsp;OpenAI · Anthropic · Azure · Gemini · RAG pipelines · Whisper
+- [reliable-webhook-processor](https://github.com/KartikMouli/reliable-webhook-processor): handles duplicate deliveries, retries and worker crashes. NestJS, PostgreSQL, BullMQ.
+- [client-request-desk](https://github.com/KartikMouli/client-request-desk): a multi-workspace app that turns customer requests into work items. React, Express, PostgreSQL.
+- [equipment-cleaning-log](https://github.com/KartikMouli/equipment-cleaning-log): cleaning records with a field-by-field audit trail. TypeScript, Express, PostgreSQL.
 
----
+I've also had [pricing fixes merged into Dify's official plugins](https://github.com/langgenius/dify-official-plugins/pulls?q=is%3Apr+author%3AKartikMouli).
 
-### Competitive programming
+## What I use
 
-- **Knight** on LeetCode — max rating **1878**
-- **Specialist** on Codeforces — max rating **1402**
-- Global rank **790** of 26,000 — LeetCode Biweekly Contest 124
-- **Meta Hacker Cup 2023** — advanced to Round 2, global rank 2932
+TypeScript, Python, NestJS, Next.js, React, PostgreSQL, Redis, BullMQ, Docker, AWS
 
----
+## Competitive programming
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KartikMouli&show_icons=true&hide_border=true&theme=default&hide=issues" alt="GitHub stats" height="150" />
-</div>
+- LeetCode: [peak rating 1878](https://leetcode.com/u/kartikmouli/), rank 790 in Biweekly Contest 124
+- Codeforces: [Specialist, peak 1402](https://codeforces.com/profile/monchi_02)
+- Meta Hacker Cup 2023: reached Round 2
