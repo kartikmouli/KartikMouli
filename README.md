@@ -4,7 +4,7 @@ Software Engineer at [WorkableAI](https://www.workableai.org), building AI for l
 
 Before this I spent two years as a founding engineer at [Unizoy](https://unizoy.com), mostly on backend systems and the AI features on top of them.
 
-[Portfolio](https://www.kartikmouli.me) · [Blog](https://www.kartikmouli.me/blog) · [LinkedIn](https://www.linkedin.com/in/kartik-mouli/) · [X](https://x.com/kartikmouli) · [Email](mailto:kartikmouli156@gmail.com)
+[Portfolio](https://www.kartikmouli.me) · [Blog](https://www.kartikmouli.me/blog) · [LinkedIn](https://www.linkedin.com/in/kartikmouli/) · [X](https://x.com/kartikmouli) · [Email](mailto:kartikmouli156@gmail.com)
 
 ## Work I've written up
 
